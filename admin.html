@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Panel</title>
+
+<style>
+body{
+  font-family: Arial, sans-serif;
+  background: #f2f5f9;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  min-height:100vh;
+}
+.box{
+  background:#fff;
+  padding:25px;
+  width:360px;
+  border-radius:10px;
+  box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+h2,h3{ text-align:center; margin-bottom:15px; }
+input{
+  width:100%;
+  padding:10px;
+  margin-bottom:10px;
+  border:1px solid #ccc;
+  border-radius:6px;
+}
+button{
+  width:100%;
+  padding:10px;
+  border:none;
+  background:#2563eb;
+  color:#fff;
+  font-weight:bold;
+  border-radius:6px;
+  cursor:pointer;
+}
+button:hover{ background:#1e40af; }
+ul{ padding-left:18px; }
+li{ margin-bottom:6px; }
+.small-btn{
+  width:auto;
+  padding:4px 8px;
+  background:red;
+  font-size:12px;
+}
+hr{ margin:15px 0; }
+</style>
+</head>
+
+<body>
+
+<div class="box">
+
+<!-- ADMIN LOGIN -->
+<div id="adminLoginBox">
+  <h2>🔐 Admin Login</h2>
+  <input id="au" placeholder="Admin Username">
+  <input id="ap" type="password" placeholder="Admin Password">
+  <button onclick="adminLogin()">Login</button>
+</div>
+
+<!-- ADMIN PANEL -->
+<div id="adminPanel" style="display:none">
+
+  <h3>👤 Create User</h3>
+  <input id="nu" placeholder="Username">
+  <input id="np" type="password" placeholder="Password">
+  <button onclick="createUser()">Create User</button>
+
+  <hr>
+
+  <h3>📋 User List</h3>
+  <ul id="userList"></ul>
+
+  <hr>
+
+  <h3>🔑 Change Admin Password</h3>
+  <input id="oldAdminPass" type="password" placeholder="Old Password">
+  <input id="newAdminPass" type="password" placeholder="New Password">
+  <button onclick="changeAdminPass()">Change Password</button>
+
+</div>
+
+</div>
+
+<script src="auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>User Login | DigitalTak</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+body{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:linear-gradient(135deg,#43cea2,#185a9d);
+}
+.login-card{
+    background:#fff;
+    width:100%;
+    max-width:380px;
+    padding:30px;
+    border-radius:16px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.25);
+}
+.logo{
+    text-align:center;
+    font-size:26px;
+    font-weight:700;
+    color:#333;
+    margin-bottom:5px;
+}
+.sub{
+    text-align:center;
+    font-size:14px;
+    color:#777;
+    margin-bottom:25px;
+}
+.input{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    margin-bottom:15px;
+    font-size:15px;
+}
+.btn{
+    width:100%;
+    padding:12px;
+    background:#185a9d;
+    color:#fff;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+}
+.btn:hover{
+    background:#134a80;
+}
+.links{
+    margin-top:15px;
+    text-align:center;
+    font-size:14px;
+}
+.links a{
+    color:#185a9d;
+    text-decoration:none;
+    font-weight:600;
+}
+.error{
+    text-align:center;
+    color:red;
+    font-size:13px;
+    margin-top:10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="login-card">
+    <div class="logo">DigitalTech</div>
+    <div class="sub">User Login Panel</div>
+
+    <input id="u" class="input" placeholder="यूज़रनेम">
+    <input id="p" type="password" class="input" placeholder="पासवर्ड">
+
+    <button class="btn" onclick="userLogin()">लॉगिन करें</button>
+
+    <div id="msg" class="error"></div>
+
+    <div class="links">
+        <a href="admin.html">एडमिन लॉगिन</a>
+    </div>
+</div>
+
+<script src="auth.js"></script>
+</body>
+</html>
